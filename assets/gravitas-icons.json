@@ -1,0 +1,375 @@
+{
+  "frames": {
+    "home": {
+      "frame": {
+        "x": 0,
+        "y": 0,
+        "w": 294,
+        "h": 229
+      },
+      "rotated": false,
+      "trimmed": false,
+      "row": 0,
+      "column": 0
+    },
+    "music": {
+      "frame": {
+        "x": 294,
+        "y": 0,
+        "w": 248,
+        "h": 229
+      },
+      "rotated": false,
+      "trimmed": false,
+      "row": 0,
+      "column": 1
+    },
+    "discover": {
+      "frame": {
+        "x": 542,
+        "y": 0,
+        "w": 244,
+        "h": 229
+      },
+      "rotated": false,
+      "trimmed": false,
+      "row": 0,
+      "column": 2
+    },
+    "charts": {
+      "frame": {
+        "x": 786,
+        "y": 0,
+        "w": 239,
+        "h": 229
+      },
+      "rotated": false,
+      "trimmed": false,
+      "row": 0,
+      "column": 3
+    },
+    "studio": {
+      "frame": {
+        "x": 1025,
+        "y": 0,
+        "w": 239,
+        "h": 229
+      },
+      "rotated": false,
+      "trimmed": false,
+      "row": 0,
+      "column": 4
+    },
+    "visual_worlds": {
+      "frame": {
+        "x": 1264,
+        "y": 0,
+        "w": 272,
+        "h": 229
+      },
+      "rotated": false,
+      "trimmed": false,
+      "row": 0,
+      "column": 5
+    },
+    "four_stems": {
+      "frame": {
+        "x": 0,
+        "y": 229,
+        "w": 294,
+        "h": 212
+      },
+      "rotated": false,
+      "trimmed": false,
+      "row": 1,
+      "column": 0
+    },
+    "vocals": {
+      "frame": {
+        "x": 294,
+        "y": 229,
+        "w": 248,
+        "h": 212
+      },
+      "rotated": false,
+      "trimmed": false,
+      "row": 1,
+      "column": 1
+    },
+    "bass": {
+      "frame": {
+        "x": 542,
+        "y": 229,
+        "w": 244,
+        "h": 212
+      },
+      "rotated": false,
+      "trimmed": false,
+      "row": 1,
+      "column": 2
+    },
+    "drums": {
+      "frame": {
+        "x": 786,
+        "y": 229,
+        "w": 239,
+        "h": 212
+      },
+      "rotated": false,
+      "trimmed": false,
+      "row": 1,
+      "column": 3
+    },
+    "instruments": {
+      "frame": {
+        "x": 1025,
+        "y": 229,
+        "w": 239,
+        "h": 212
+      },
+      "rotated": false,
+      "trimmed": false,
+      "row": 1,
+      "column": 4
+    },
+    "favorites": {
+      "frame": {
+        "x": 1264,
+        "y": 229,
+        "w": 272,
+        "h": 212
+      },
+      "rotated": false,
+      "trimmed": false,
+      "row": 1,
+      "column": 5
+    },
+    "earn": {
+      "frame": {
+        "x": 0,
+        "y": 441,
+        "w": 294,
+        "h": 197
+      },
+      "rotated": false,
+      "trimmed": false,
+      "row": 2,
+      "column": 0
+    },
+    "neuro": {
+      "frame": {
+        "x": 294,
+        "y": 441,
+        "w": 248,
+        "h": 197
+      },
+      "rotated": false,
+      "trimmed": false,
+      "row": 2,
+      "column": 1
+    },
+    "wellness": {
+      "frame": {
+        "x": 542,
+        "y": 441,
+        "w": 244,
+        "h": 197
+      },
+      "rotated": false,
+      "trimmed": false,
+      "row": 2,
+      "column": 2
+    },
+    "marketplace": {
+      "frame": {
+        "x": 786,
+        "y": 441,
+        "w": 239,
+        "h": 197
+      },
+      "rotated": false,
+      "trimmed": false,
+      "row": 2,
+      "column": 3
+    },
+    "more": {
+      "frame": {
+        "x": 1025,
+        "y": 441,
+        "w": 239,
+        "h": 197
+      },
+      "rotated": false,
+      "trimmed": false,
+      "row": 2,
+      "column": 4
+    },
+    "light_mode": {
+      "frame": {
+        "x": 1264,
+        "y": 441,
+        "w": 272,
+        "h": 197
+      },
+      "rotated": false,
+      "trimmed": false,
+      "row": 2,
+      "column": 5
+    },
+    "dark_mode": {
+      "frame": {
+        "x": 0,
+        "y": 638,
+        "w": 294,
+        "h": 191
+      },
+      "rotated": false,
+      "trimmed": false,
+      "row": 3,
+      "column": 0
+    },
+    "search": {
+      "frame": {
+        "x": 294,
+        "y": 638,
+        "w": 248,
+        "h": 191
+      },
+      "rotated": false,
+      "trimmed": false,
+      "row": 3,
+      "column": 1
+    },
+    "add": {
+      "frame": {
+        "x": 542,
+        "y": 638,
+        "w": 244,
+        "h": 191
+      },
+      "rotated": false,
+      "trimmed": false,
+      "row": 3,
+      "column": 2
+    },
+    "upload": {
+      "frame": {
+        "x": 786,
+        "y": 638,
+        "w": 239,
+        "h": 191
+      },
+      "rotated": false,
+      "trimmed": false,
+      "row": 3,
+      "column": 3
+    },
+    "download": {
+      "frame": {
+        "x": 1025,
+        "y": 638,
+        "w": 239,
+        "h": 191
+      },
+      "rotated": false,
+      "trimmed": false,
+      "row": 3,
+      "column": 4
+    },
+    "settings": {
+      "frame": {
+        "x": 1264,
+        "y": 638,
+        "w": 272,
+        "h": 191
+      },
+      "rotated": false,
+      "trimmed": false,
+      "row": 3,
+      "column": 5
+    },
+    "star": {
+      "frame": {
+        "x": 0,
+        "y": 829,
+        "w": 294,
+        "h": 195
+      },
+      "rotated": false,
+      "trimmed": false,
+      "row": 4,
+      "column": 0
+    },
+    "bookmark": {
+      "frame": {
+        "x": 294,
+        "y": 829,
+        "w": 248,
+        "h": 195
+      },
+      "rotated": false,
+      "trimmed": false,
+      "row": 4,
+      "column": 1
+    },
+    "shuffle": {
+      "frame": {
+        "x": 542,
+        "y": 829,
+        "w": 244,
+        "h": 195
+      },
+      "rotated": false,
+      "trimmed": false,
+      "row": 4,
+      "column": 2
+    },
+    "repeat": {
+      "frame": {
+        "x": 786,
+        "y": 829,
+        "w": 239,
+        "h": 195
+      },
+      "rotated": false,
+      "trimmed": false,
+      "row": 4,
+      "column": 3
+    },
+    "previous": {
+      "frame": {
+        "x": 1025,
+        "y": 829,
+        "w": 239,
+        "h": 195
+      },
+      "rotated": false,
+      "trimmed": false,
+      "row": 4,
+      "column": 4
+    },
+    "next": {
+      "frame": {
+        "x": 1264,
+        "y": 829,
+        "w": 272,
+        "h": 195
+      },
+      "rotated": false,
+      "trimmed": false,
+      "row": 4,
+      "column": 5
+    }
+  },
+  "meta": {
+    "image": "png_sprite_sheet_style_a_transparent_background.png",
+    "size": {
+      "w": 1536,
+      "h": 1024
+    },
+    "scale": "1",
+    "columns": 6,
+    "rows": 5,
+    "format": "RGBA8888"
+  }
+}
